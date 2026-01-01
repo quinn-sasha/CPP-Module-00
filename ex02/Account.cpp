@@ -1,6 +1,6 @@
-#include "Account.hpp"
-#include <ctime> // std::time_t, struct std::tm, std::localtime
+#include <ctime>  // std::time_t, struct std::tm, std::localtime
 #include <iostream>
+#include "Account.hpp"
 
 int Account::_nbAccounts = 0;
 int Account::_totalAmount = 0;

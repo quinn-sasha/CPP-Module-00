@@ -1,5 +1,5 @@
-#ifndef CONTACT_HPP
-#define CONTACT_HPP
+#ifndef EX01_CONTACT_HPP_
+#define EX01_CONTACT_HPP_
 
 #include <string>
 
@@ -10,7 +10,7 @@ class Contact {
   std::string phone_number;
   std::string darkest_secret;
 
-public:
+ public:
   Contact();
   Contact(std::string first_name, std::string last_name, std::string nickname,
           std::string phone_number, std::string darkest_secret);
@@ -28,4 +28,4 @@ public:
   std::string get_darkest_secret() const;
 };
 
-#endif
+#endif // EX01_CONTACT_HPP_

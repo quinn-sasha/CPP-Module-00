@@ -1,15 +1,15 @@
-#ifndef PHONEBOOK_H
-#define PHONEBOOK_H
+#ifndef EX01_PHONEBOOK_HPP_
+#define EX01_PHONEBOOK_HPP_
 
 #include "Contact.hpp"
 
 class PhoneBook {
-  static const int max_size = 8;
-  Contact contacts[max_size];
+  static const int kMaxSize = 8;
+  Contact contacts[kMaxSize];
   int index;
   int size;
 
-public:
+ public:
   PhoneBook();
 
   void add(const Contact &contact);
@@ -17,4 +17,4 @@ public:
   void search() const;
 };
 
-#endif
+#endif  // EX01_PHONEBOOK_HPP_

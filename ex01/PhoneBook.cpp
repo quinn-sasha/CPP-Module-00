@@ -2,13 +2,14 @@
 #include <iomanip>
 #include <iostream>
 #include <sstream>
+#include <string>
 
 PhoneBook::PhoneBook() : index(0), size(0) {}
 
 void PhoneBook::add(const Contact &contact) {
   this->contacts[index] = contact;
-  index = (index + 1) % max_size;
-  if (size < max_size)
+  index = (index + 1) % kMaxSize;
+  if (size < kMaxSize)
     size++;
 }
 

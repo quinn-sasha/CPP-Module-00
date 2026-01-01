@@ -1,6 +1,6 @@
-#include "PhoneBook.hpp"
-#include <iostream>
 #include <string>
+#include <iostream>
+#include "PhoneBook.hpp"
 
 void print_usage() {
   std::cout << "Enter either command:" << std::endl;
